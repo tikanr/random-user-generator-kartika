@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+body {
+  @apply bg-gradient-to-br from-indigo-600 via-blue-700 to-purple-800 text-white min-h-screen;
+}
